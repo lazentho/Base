@@ -1,6 +1,6 @@
 --!nocheck
 --[[
-MenuBase — reusable Drawing-based menu framework for Roblox executors.
+
 
 Load it, create a menu, declare tabs, start it:
 
